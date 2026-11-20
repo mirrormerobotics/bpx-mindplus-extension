@@ -2,6 +2,8 @@
 
 [English](README.md) | 中文
 
+BPX 机器人扩展可通过 Mind+ V2 的 Python 积木连接并控制 BPX、读取状态。参见[积木概览](#五确认-bpx-积木已经出现)和[示例程序](#八常用积木及用法)。
+
 ## 适用环境
 
 本仓库当前发布的 BPX Mind+ Python 积木扩展包仅支持：
@@ -11,6 +13,8 @@
 - Mind+ Python 积木模式
 
 暂不支持 Linux 和 macOS。
+
+扩展内置 Windows 64 位版 [BPX SDK 1.0.9](https://github.com/mirrormerobotics/bpx_sdk_open)，支持 CPython 3.8–3.14。SDK 根据当前 Python 版本自动选择原生模块，不支持 32 位 Python 或 PyPy。
 
 ## 一、准备机器人和网络
 
@@ -187,23 +191,26 @@ BPX 停止移动
 仅在有足够空间和安全保障的条件下操作。
 
 
+## 更新日志
+
+- **0.1.4**：随包提供 Windows 版 BPX SDK 1.0.9，并更新中文积木标签。
+- **仓库结构**：将构建文件移至根目录，BPX 扩展源码放在 `extension/`。
+
 ## 扩展开发与打包
 
-如果想开发自己的 Mind+ 扩展，本仓库的 `extension-builder` 目录提供了通用的 Mind+ V2 扩展打包工具，并保留 BPX 扩展作为完整示例。
+本仓库采用 [Mind+ V2 官方脚手架](https://gitee.com/mind-plus/mindplus-ext2-builder) 的结构。构建配置在仓库根目录，BPX 扩展源码在 [`extension/`](extension/)。上游脚手架的 MIT 许可证见 [LICENSE-MINDPLUS](LICENSE-MINDPLUS)。
 
-它可以用于：
+安装 Node.js 和 npm 后，在仓库根目录执行：
 
-- 重新打包 BPX 扩展
-- 修改或增加 BPX 积木
-- 复制空白模板，开发其他 Mind+ 扩展
-- 将扩展源码打包成 Mind+ 可以加载的 ZIP 文件
+```sh
+npm ci
+npm run build
+```
 
-## SDK 子模块
+在 Mind+ 中选择 `build/ext-M1chael0919-bpxRobot@0.1.4/config.json` 加载测试扩展。请保留完整的构建产物目录。
 
-本仓库通过 Git 子模块引用官方 SDK：[mirrormerobotics/bpx_sdk_open](https://github.com/mirrormerobotics/bpx_sdk_open)，路径为 `libraries/bpx_sdk_open`。
+构建完成后，在 PowerShell 中执行以下命令生成 ZIP：
 
-克隆仓库时请使用：
-
-```bash
-git clone --recurse-submodules https://github.com/mirrormerobotics/bpx-mindplus-extension.git
+```powershell
+Compress-Archive -LiteralPath 'build/ext-M1chael0919-bpxRobot@0.1.4' -DestinationPath 'build/MindPlus-extension-M1chael0919-bpxRobot-v0.1.4.zip'
 ```

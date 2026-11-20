@@ -2,6 +2,8 @@
 
 English | [中文](README.zh-CN.md)
 
+The BPX Robot extension connects to BPX, controls it, and reads its state from Mind+ V2 Python blocks. See the [block overview](#5-confirm-that-the-bpx-blocks-are-available) and [example programs](#8-common-blocks-and-usage).
+
 ## Supported Environment
 
 The current BPX Mind+ Python block extension supports:
@@ -11,6 +13,8 @@ The current BPX Mind+ Python block extension supports:
 - Mind+ Python Block Mode
 
 Linux and macOS are not currently supported.
+
+The extension bundles [BPX SDK 1.0.9](https://github.com/mirrormerobotics/bpx_sdk_open) for 64-bit Windows CPython 3.8–3.14. The SDK selects the native module for the running Python version. 32-bit Python and PyPy are unsupported.
 
 ## 1. Prepare the Robot and Network
 
@@ -179,23 +183,26 @@ A right-side flip can be arranged as follows:
 
 Run this action only with sufficient clear space and appropriate safety precautions.
 
+## Changelog
+
+- **0.1.4**: Bundles BPX SDK 1.0.9 for Windows and updates Chinese block labels.
+- **Repository layout**: Moves the build files to the root and places BPX source in `extension/`.
+
 ## Extension Development and Packaging
 
-The `extension-builder` directory provides a general-purpose Mind+ V2 extension packaging tool and retains the BPX extension as a complete example.
+This repository follows the [Mind+ V2 builder layout](https://gitee.com/mind-plus/mindplus-ext2-builder). Build files are at the repository root and BPX source is in [`extension/`](extension/). The upstream builder's MIT license is in [LICENSE-MINDPLUS](LICENSE-MINDPLUS).
 
-It can be used to:
+With Node.js and npm installed, run these commands from the repository root:
 
-- Rebuild the BPX extension
-- Modify or add BPX blocks
-- Copy the blank template to develop another Mind+ extension
-- Package extension source into a ZIP that Mind+ can load
+```sh
+npm ci
+npm run build
+```
 
-## SDK Submodule
+In Mind+, load `build/ext-M1chael0919-bpxRobot@0.1.4/config.json` as a test extension. Keep the complete build output directory together.
 
-This repository includes the official [mirrormerobotics/bpx_sdk_open](https://github.com/mirrormerobotics/bpx_sdk_open) SDK as a Git submodule at `libraries/bpx_sdk_open`.
+To create a ZIP in PowerShell after building:
 
-Clone the repository with:
-
-```bash
-git clone --recurse-submodules https://github.com/mirrormerobotics/bpx-mindplus-extension.git
+```powershell
+Compress-Archive -LiteralPath 'build/ext-M1chael0919-bpxRobot@0.1.4' -DestinationPath 'build/MindPlus-extension-M1chael0919-bpxRobot-v0.1.4.zip'
 ```
