@@ -53,13 +53,13 @@ ping 192.168.1.52
 2. 进入“程序设计”。
 3. 选择“Python 积木模式”，新建一个项目。
 
-   ![选择 Python 积木模式](extension/assets/mindplus-python-mode.jpg)
+   ![选择 Python 积木模式](assets/mindplus-python-mode.jpg)
 
 4. 点击顶部的“Python 未连接”，选择“Mind+ 内置 Python”。如果尚未安装，请先下载；显示“可用”后，点击右下角“连接”。
 
-   ![点击顶部的 Python 未连接](extension/assets/mindplus-python-disconnected.jpg)
+   ![点击顶部的 Python 未连接](assets/mindplus-python-disconnected.jpg)
 
-   ![选择 Mind+ 内置 Python 并点击连接](extension/assets/mindplus-python-environment.jpg)
+   ![选择 Mind+ 内置 Python 并点击连接](assets/mindplus-python-environment.jpg)
 
    注：上图中的内置 Python 已显示“可用”，此时无需重复下载，选择该项后点击“连接”即可。
 
@@ -87,7 +87,7 @@ ping 192.168.1.52
 
 扩展页面大致如下：
 
-![BPX 机器人测试扩展](extension/assets/mindplus-step-4.png)
+![BPX 机器人测试扩展](assets/mindplus-step-4.png)
 
 ## 五、确认 BPX 积木已经出现
 
@@ -99,7 +99,7 @@ ping 192.168.1.52
 - BPX 趴下
 - 其他运动和状态积木
 
-![BPX 机器人积木](extension/assets/bpx-blocks-v0.1.3.png)
+![BPX 机器人积木](assets/bpx-blocks-v0.1.3.png)
 
 
 ## 六、确认 BPX 是否可以连接
@@ -115,7 +115,7 @@ ping 192.168.1.52
 5. 从“BPX机器人”分类拖出椭圆形的“BPX 电量（%）”，放进“打印”积木的输入框。
 
 
-![连接 BPX 并打印一次电量](extension/assets/bpx-battery-once.png)
+![连接 BPX 并打印一次电量](assets/bpx-battery-once.png)
 
 ## 七、运行并查看结果
 
@@ -154,7 +154,7 @@ BPX 按速度 前进［0］横移［0］转向［0.2］持续［4］秒后停止
 
 含义是：按转向参数 `0.2` 运动约 4 秒，然后自动执行停止流程。
 
-![按指定速度转向 4 秒后停止](extension/assets/bpx-timed-velocity.png)
+![按指定速度转向 4 秒后停止](assets/bpx-timed-velocity.png)
 
 这个积木可以近似等效为以下结构（循环调用会产生少量额外耗时）：
 
@@ -173,12 +173,12 @@ BPX 停止移动
 
 **遛步：**
 
-![切换到遛步并前进](extension/assets/bpx-pace-example.png)
+![切换到遛步并前进](assets/bpx-pace-example.png)
 
 
 **奔跑：**
 
-![切换到奔跑并前进](extension/assets/bpx-running-example.png)
+![切换到奔跑并前进](assets/bpx-running-example.png)
 
 示例参数不代表适用于所有场地和机器人状态，应先在安全条件下低速测试。
 
@@ -186,7 +186,7 @@ BPX 停止移动
 
 右侧翻可以按下图搭建：
 
-![右侧翻示例](extension/assets/bpx-right-flip-example.png)
+![右侧翻示例](assets/bpx-right-flip-example.png)
 
 仅在有足够空间和安全保障的条件下操作。
 
@@ -198,7 +198,7 @@ BPX 停止移动
 
 ## 扩展开发与打包
 
-本仓库采用 [Mind+ V2 官方脚手架](https://gitee.com/mind-plus/mindplus-ext2-builder) 的结构。构建配置在仓库根目录，BPX 扩展源码在 [`extension/`](extension/)。上游脚手架的 MIT 许可证见 [LICENSE-MINDPLUS](LICENSE-MINDPLUS)。
+本仓库采用 [Mind+ V2 官方脚手架](https://gitee.com/mind-plus/mindplus-ext2-builder) 的结构。构建配置在仓库根目录，BPX 扩展源码在 [`extension/`](./)。上游脚手架的 MIT 许可证见 [LICENSE-MINDPLUS](../LICENSE-MINDPLUS)。
 
 安装 Node.js 和 npm 后，在仓库根目录执行：
 
