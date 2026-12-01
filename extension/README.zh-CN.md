@@ -1,6 +1,6 @@
 # BPX 接入 Mind+ 指导说明书
 
-[English](README.md) | 中文
+[English](README.en.md) | 中文
 
 BPX 机器人扩展可通过 Mind+ V2 的 Python 积木连接并控制 BPX、读取状态。参见[积木概览](#五确认-bpx-积木已经出现)和[示例程序](#八常用积木及用法)。
 
@@ -198,7 +198,7 @@ BPX 停止移动
 
 ## 扩展开发与打包
 
-本仓库采用 [Mind+ V2 官方脚手架](https://gitee.com/mind-plus/mindplus-ext2-builder) 的结构。构建配置在仓库根目录，BPX 扩展源码在 [`extension/`](extension/)。上游脚手架的 MIT 许可证见 [LICENSE-MINDPLUS](LICENSE-MINDPLUS)。
+本仓库采用 [Mind+ V2 官方脚手架](https://gitee.com/mind-plus/mindplus-ext2-builder) 的结构。构建配置在仓库根目录，BPX 扩展源码在 [`extension/`](./)。上游脚手架的 MIT 许可证见 [LICENSE-MINDPLUS](../LICENSE-MINDPLUS)。
 
 安装 Node.js 和 npm 后，在仓库根目录执行：
 
