@@ -2,7 +2,7 @@
 
 [English](README.md) | 中文
 
-`bpxRobot` 是一个适用于 Mind+ V2 Python 积木模式的扩展，可通过 Python 积木连接、控制 BPX 四足机器人并读取状态。
+BPX 机器人扩展可通过 Mind+ V2 的 Python 积木连接并控制 BPX、读取状态。参见[积木概览](extension/README.zh-CN.md#五确认-bpx-积木已经出现)和[示例程序](extension/README.zh-CN.md#八常用积木及用法)。
 
 扩展内置 Windows 64 位版 [BPX SDK 1.0.9](https://github.com/mirrormerobotics/bpx_sdk_open)，支持 CPython 3.8–3.14。SDK 根据当前 Python 版本自动选择原生模块，不支持 32 位 Python 或 PyPy。
 
