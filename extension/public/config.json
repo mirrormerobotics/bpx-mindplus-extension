@@ -138,6 +138,7 @@
   "main": "main.js",
   "isDevice": false,
   "sku": "BPX",
+  "compatibilityId": "",
   "mode": "python-block",
   "meta": {
     "runtimeVersion": "0.0.1"
