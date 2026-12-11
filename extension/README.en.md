@@ -63,31 +63,21 @@ For more information, see [BPX SDK: Network Connection and IP](https://github.co
 
 The top bar should finally show `Mind+ built-in Python 3.11.9 - connected successfully` or an equivalent connected status.
 
-## 3. Enable Extension Developer Mode
+## 3. Load the BPX Python Block Extension
 
-Loading a test extension requires Extension Developer Mode in Mind+ V2. Use Mind+ V2.0.7 or later.
+After entering **Python Block Mode**, load the **BPX Robot** extension by following these steps:
 
-1. Click the gear icon in the upper-right corner of Mind+.
-2. Find and enable **Extension Developer Mode**.
-3. Return to the programming page.
-4. Click the orange **Extensions** button in the lower-left corner.
-5. If **Load Test Extension** appears in the lower-left corner of the extension page, Developer Mode is enabled.
+1. Click **Extensions** in the bottom-left of the programming page to open the extension library.
+2. Search for "BPX Robot" in the upper-right search box.
+3. Find the BPX Robot extension card in the search results and click it to load the extension.
 
-If this setting is unavailable, update Mind+ and reopen the application.
-
-## 4. Load the BPX Python Block Extension
-
-1. Download `MindPlus-extension-mirrormerobotics-bpxRobot-v0.1.4.zip` from the [v0.1.4 release](https://github.com/mirrormerobotics/bpx-mindplus-extension/releases/tag/v0.1.4), then extract the complete ZIP.
-2. Click **Load Test Extension** in the lower-left corner of the extension page.
-3. Select `config.json` from the extracted directory.
-4. After loading, a **BPX Robot** card marked **Test** appears on the extension page.
-5. Click the card to add it to the project, then click **Back** in the upper-left corner.
-
-The extension page should look similar to this:
+After successful loading, the BPX Robot extension card should be shown in the extension library. The extension page should look similar to this:
 
 ![BPX Robot test extension](assets/en-mindplus-step-4.png)
 
-## 5. Confirm That the BPX Blocks Are Available
+Next: Return to the programming page and check whether the **BPX Robot** category appears in the block category list on the left. 
+
+## 4. Confirm That the BPX Blocks Are Available
 
 Return to the programming page and check the category list on the left. Open **BPX Robot** to find blocks such as:
 
@@ -100,7 +90,7 @@ Return to the programming page and check the category list on the left. Open **B
 ![BPX Robot blocks](assets/en-bpx-blocks-v0.1.3.png)
 
 
-## 6. Confirm That BPX Can Connect
+## 5. Confirm That BPX Can Connect
 
 First build a program that reads the battery level without commanding robot motion.
 
@@ -112,7 +102,7 @@ First build a program that reads the battery level without commanding robot moti
 
 ![Connect to BPX and print the battery once](assets/en-bpx-battery-once.png)
 
-## 7. Run the Program and View the Result
+## 6. Run the Program and View the Result
 
 1. Click the orange **Run** button in the upper-right corner.
 2. The program connects to the robot first, which may take a few seconds.
@@ -124,7 +114,7 @@ First build a program that reads the battery level without commanding robot moti
 
 `34` means the battery level is approximately 34%. To stop the program while it is running, click the stop button in the upper-right corner.
 
-## 8. Common Blocks and Usage
+## 7. Common Blocks and Usage
 
 The following examples use extension version 0.1.4. Each image shows a separate program. Replace the example IP with the actual robot IP.
 
